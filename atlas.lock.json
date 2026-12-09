@@ -1,0 +1,20 @@
+{
+  "schema": 1,
+  "packs": {
+    "core": {
+      "version": "1.2.0",
+      "sha256": "fccc961e9005b4ee559c750916d415b0eb2a331ab6b91916d4eafe4d1e348b68",
+      "source": "atlas"
+    },
+    "git-hygiene": {
+      "version": "1.0.0",
+      "sha256": "d502c41b117e62690fafc50c61cf20a19035e5d2f8be118349dbea59e84b5eca",
+      "source": "atlas"
+    },
+    "ruby-sorbet": {
+      "version": "1.0.0",
+      "sha256": "ba89316bbf44c84ee2283d621b03fb19994d5e3f2d74e081536b249bf6a5e85d",
+      "source": "atlas"
+    }
+  }
+}
